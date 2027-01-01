@@ -1,0 +1,127 @@
+{
+  "files": [
+    {
+      "path": "_retail_/Interface/AddOns/MogIt_Artifact.zip",
+      "hash": "",
+      "version": "99.0"
+    },
+    {
+      "path": "_retail_/Interface/AddOns/MogIt_Cloth.zip",
+      "hash": "",
+      "version": "99.0"
+    },
+    {
+      "path": "_retail_/Interface/AddOns/MogIt_Leather.zip",
+      "hash": "",
+      "version": "99.0"
+    },
+    {
+      "path": "_retail_/Interface/AddOns/MogIt_Mail.zip",
+      "hash": "",
+      "version": "99.0"
+    },
+    {
+      "path": "_retail_/Interface/AddOns/MogIt_OneHanded.zip",
+      "hash": "",
+      "version": "99.0"
+    },
+    {
+      "path": "_retail_/Interface/AddOns/MogIt_Other.zip",
+      "hash": "",
+      "version": "99.0"
+    },
+    {
+      "path": "_retail_/Interface/AddOns/MogIt_Plate.zip",
+      "hash": "",
+      "version": "99.0"
+    },
+    {
+      "path": "_retail_/Interface/AddOns/MogIt_Ranged.zip",
+      "hash": "",
+      "version": "99.0"
+    },
+    {
+      "path": "_retail_/Interface/AddOns/MogIt_TwoHanded.zip",
+      "hash": "",
+      "version": "99.0"
+    },
+    {
+      "path": "_retail_/Interface/AddOns/Minstrel_Helper.zip",
+      "hash": "",
+      "version": "99.0"
+    },
+    {
+      "path": "_retail_/Interface/AddOns/UnlimitedChatMessage.zip",
+      "hash": "",
+      "version": "99.0"
+    },
+    {
+      "path": "_retail_/Wow_exec.exe",
+      "hash": "",
+      "version": "99.0"
+    },
+    {
+      "path": "_retail_/Wow.exe",
+      "hash": "b3f1b73c4a3372561c4b17dc12d933ef",
+      "version": "99.0"
+    },
+    {
+      "path": "_retail_/wow_loader.dll",
+      "hash": "c73646a31040ed50b779bb1a3d4f2d4a",
+      "version": "99.0"
+    },
+    {
+      "path": "_retail_/Interface/AddOns/RPSDarkmoon_AnimKitData.zip",
+      "hash": "00f5a34d150738ca2917dc289b2b463a",
+      "version": "99.0"
+    },
+    {
+      "path": "_retail_/Interface/AddOns/totalRP3_Data.zip",
+      "hash": "5296b9cee00f611a41e289d7c69a7790",
+      "version": "99.0"
+    },
+    {
+      "path": "_retail_/Interface/AddOns/RPSDarkmoon.zip",
+      "hash": "d8668084d06b1d8dc9c53652321cfbca",
+      "version": "99.0"
+    },
+    {
+      "path": "_retail_/Interface/AddOns/totalRP3.zip",
+      "hash": "d24b16db9555583c9137422f81ccc4b7",
+      "version": "99.0"
+    },
+    {
+      "path": "_retail_/Interface/AddOns/RPSDarkmoon_SpellData.zip",
+      "hash": "ed7280a173b3ca238ab2554c959d5221",
+      "version": "99.0"
+    },
+    {
+      "path": "_retail_/Interface/AddOns/MogIt.zip",
+      "hash": "a64077896405276f13340d33242492df",
+      "version": "99.0"
+    },
+    {
+      "path": "DarkmoonLauncher.exe",
+      "hash": "3f77e049962acd4f0930b960f5de8b57",
+      "version": "99.0"
+    },
+    {
+      "path": "_retail_/Interface/AddOns/!Fiber_Equipment.zip",
+      "hash": "b6bb57ef8492a66fdcffac99ba353c06",
+      "version": "99.0"
+    },
+    {
+      "path": "_retail_/Interface/AddOns/!Fiber_Interface.zip",
+      "hash": "c6075290b3e1fcdb13a486f293465270",
+      "version": "99.0"
+    },
+    {
+      "path": "_retail_/Interface/AddOns/!Fiber_Music.zip",
+      "hash": "a226d2af912e1feb386c72dbde4cce0e",
+      "version": "99.0"
+    }
+  ],
+  "name": "Darkmoon Launcher",
+  "news": "Deprecated",
+  "version": "99.0"
+}
